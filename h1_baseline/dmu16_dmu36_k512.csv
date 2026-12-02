@@ -1,0 +1,3 @@
+dataset,instance,jobs,machines,seed,budget,reference,greedy,best,gap_pct,decode_seconds
+DMU,dmu16,30,20,20261202,512,3751,4237,4170,11.170354572114103,17.548
+DMU,dmu36,50,20,20261202,512,5621,6605,6181,9.962640099626402,3.198

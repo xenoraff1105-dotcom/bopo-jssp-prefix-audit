@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+h1_probe/propagation/build/
+h1_baseline/local_search/critical_blocks.exe
+h1_validation/public_bounds.json

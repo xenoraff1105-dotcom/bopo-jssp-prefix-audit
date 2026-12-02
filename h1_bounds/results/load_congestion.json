@@ -1,0 +1,2943 @@
+{
+  "measure": "Before each action, take the maximum across machines of the summed processing time of ready job-front operations assigned there, divided by the total duration of all not-yet-appended operations.",
+  "matching": "Within-instance and within-progress-decile, among steps with >=2 eligible jobs; top quartile with fractional weights for tied thresholds vs remaining three quarters.",
+  "aggregation": "Equal instance weight. Per-instance delta rates divided by the full-trajectory mean growth before between-instance averaging. Critical difference is high minus remaining; growth ratio is mean normalized high rate / mean normalized remaining rate.",
+  "greedy": {
+    "summary": {
+      "bootstrap": {
+        "unit": "instance",
+        "strata": "benchmark and shape",
+        "repeats": 10000,
+        "seed": 20261202
+      },
+      "groups": {
+        "all": {
+          "n": 40,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.980767656741257,
+              "ci95": [
+                8.199075045572984,
+                9.838621919457351
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 7.164384559340279,
+              "ci95": [
+                6.510409674840624,
+                7.918644100201153
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.8163830974009785,
+              "ci95": [
+                1.2023922355584042,
+                2.4709476115151676
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 1.0489356354048813,
+              "ci95": [
+                0.8128077338334282,
+                1.2866744979392473
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 0.9713294068458908,
+              "ci95": [
+                0.8922621749123933,
+                1.050931952886507
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.1200664325742946,
+              "ci95": [
+                1.0033824198271777,
+                1.2417887315442049
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9629468296941827,
+              "ci95": [
+                0.9226532750207422,
+                1.001647968444442
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 9.994056898696133,
+              "ci95": [
+                9.166793740224103,
+                10.830720916254545
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 7.056629969685778,
+              "ci95": [
+                6.503896362203621,
+                7.623517804755447
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 2.9374269290103534,
+              "ci95": [
+                2.1282155958832716,
+                3.774029728672151
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.6797726291068025,
+              "ci95": [
+                0.467301875060346,
+                0.9046657623097442
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.6185462369167322,
+              "ci95": [
+                0.5137376097185858,
+                0.7304992746189856
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.7587156374421454,
+              "ci95": [
+                0.5691689200346054,
+                0.9501196012278368
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.5693966737784081,
+              "ci95": [
+                0.45881764496321215,
+                0.6819663594268012
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 1.079896920665662,
+              "ci95": [
+                0.7737293219352056,
+                1.4413687341506605
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.098984341890536,
+              "ci95": [
+                0.702424323520403,
+                1.5801949953588748
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.1631653981663876,
+              "ci95": [
+                1.002078923855641,
+                1.3457111719956543
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.3324904629446686,
+              "ci95": [
+                0.9474683591870499,
+                1.8246214658972573
+              ]
+            }
+          }
+        },
+        "DMU_30x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.659300722922927,
+              "ci95": [
+                7.095167229449908,
+                10.23297613365361
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 8.05754997896199,
+              "ci95": [
+                6.773893242554659,
+                9.338912984790406
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 0.6017507439609375,
+              "ci95": [
+                -0.8963548198328286,
+                2.1663938804699097
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 1.4403980420760685,
+              "ci95": [
+                0.861673436137259,
+                2.0181457340150133
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 0.8116683292449529,
+              "ci95": [
+                0.6236869769501185,
+                1.010643227470929
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.2601272299326314,
+              "ci95": [
+                1.0287621375039524,
+                1.4958864111897423
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9193354109058104,
+              "ci95": [
+                0.8421784243908005,
+                0.9949550317323981
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 9.869062114746535,
+              "ci95": [
+                7.644827862219165,
+                12.038449440247078
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 8.611385817073236,
+              "ci95": [
+                7.166708951870901,
+                10.055024328247358
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 1.257676297673299,
+              "ci95": [
+                -0.5724631648127478,
+                3.101979655696486
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.8012004073807939,
+              "ci95": [
+                0.4338215928584148,
+                1.1854971458792534
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.49823059123287666,
+              "ci95": [
+                0.29933763471413155,
+                0.7621702568864533
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 1.0797692229604077,
+              "ci95": [
+                0.593534669823287,
+                1.5415787488086454
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.4572804543944112,
+              "ci95": [
+                0.28230498138970483,
+                0.6627849647122195
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 1.774614075944032,
+              "ci95": [
+                0.8530252881304734,
+                3.237015798967334
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.6080915573614525,
+              "ci95": [
+                0.6822740006946738,
+                3.101039894083094
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.370693671737329,
+              "ci95": [
+                1.03405981598263,
+                1.776437827570946
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 2.3612844428051822,
+              "ci95": [
+                1.1560752845002666,
+                4.112594446789067
+              ]
+            }
+          }
+        },
+        "DMU_50x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.560925655114032,
+              "ci95": [
+                7.229488005039106,
+                10.081707458961969
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 7.185789664079577,
+              "ci95": [
+                6.148499200603408,
+                8.274285307351438
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.3751359910344547,
+              "ci95": [
+                0.507508176178851,
+                2.309122750004513
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 1.2215762724948298,
+              "ci95": [
+                0.8804354311866176,
+                1.5546787966777806
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 0.9176327361668013,
+              "ci95": [
+                0.8002843068849688,
+                1.03609049435122
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.142321725213243,
+              "ci95": [
+                0.9752120168323843,
+                1.3140667144007903
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9542952957362661,
+              "ci95": [
+                0.8972178020424618,
+                1.0099086548908036
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 10.245470861401518,
+              "ci95": [
+                8.647254348053536,
+                11.865578546651538
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 7.359055460318227,
+              "ci95": [
+                6.269139349649768,
+                8.482110807961304
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 2.8864154010832905,
+              "ci95": [
+                1.6033137224918377,
+                4.087967098856347
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.8890453155165996,
+              "ci95": [
+                0.4231051011432888,
+                1.4346029182581488
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.4959722297530521,
+              "ci95": [
+                0.2961098082704443,
+                0.7186264305722176
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.8763604309378563,
+              "ci95": [
+                0.5274018453262317,
+                1.2298505223048304
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.5507256550023201,
+              "ci95": [
+                0.3193925845671041,
+                0.7798788307396192
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 1.3312256901357753,
+              "ci95": [
+                0.850938969265045,
+                1.93617209900631
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.7925304325188958,
+              "ci95": [
+                0.7358582501059825,
+                3.500718657115037
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.1970317052982107,
+              "ci95": [
+                0.9657559102040214,
+                1.4644482254872495
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.5912831061668344,
+              "ci95": [
+                0.9648885422090397,
+                2.7626633380413654
+              ]
+            }
+          }
+        },
+        "TA_30x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 10.951585976627712,
+              "ci95": [
+                8.948247078464107,
+                13.355592654424038
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 7.278797996661102,
+              "ci95": [
+                5.78742348358375,
+                9.593767390094603
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 3.6727879799666105,
+              "ci95": [
+                2.1591541457985532,
+                5.431274346132442
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.9167246385107243,
+              "ci95": [
+                0.39641040479697176,
+                1.4791472290004992
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0299843859388291,
+              "ci95": [
+                0.842510189108904,
+                1.2034224638434132
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.019461845965493,
+              "ci95": [
+                0.8379890390180669,
+                1.189797785662586
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.995738650120573,
+              "ci95": [
+                0.9389600035548755,
+                1.056229585769715
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 11.237458193979935,
+              "ci95": [
+                9.632107023411372,
+                13.110367892976589
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 6.465997770345597,
+              "ci95": [
+                5.752508361204013,
+                7.536231884057972
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 4.771460423634337,
+              "ci95": [
+                2.8539576365663324,
+                6.867335562987736
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.5480446627836469,
+              "ci95": [
+                0.1592129133016957,
+                1.0269473259584003
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.9143819941995368,
+              "ci95": [
+                0.7369434975179934,
+                1.1087807355716495
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.40638609036760676,
+              "ci95": [
+                0.2041501619358339,
+                0.6383003299528662
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.8307481865883506,
+              "ci95": [
+                0.5859796461857322,
+                1.053222284660218
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.89003741321295,
+              "ci95": [
+                0.3294025340678599,
+                1.7556431548896716
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 0.5993607335448607,
+              "ci95": [
+                0.16090723101621562,
+                1.2484713073794522
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.0238247213182368,
+              "ci95": [
+                0.7933777374925802,
+                1.2671442675449105
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 0.4891808335285332,
+              "ci95": [
+                0.21267406760618865,
+                0.9727097637124764
+              ]
+            }
+          }
+        },
+        "TA_50x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 7.7512582723003565,
+              "ci95": [
+                6.808487846563999,
+                8.955082336845866
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 6.135400597658447,
+              "ci95": [
+                5.341373437565823,
+                7.116765395990512
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.61585767464191,
+              "ci95": [
+                0.6542357320580435,
+                2.511669652284211
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.6170435885379028,
+              "ci95": [
+                0.2575507062222262,
+                1.0250961421195552
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.1260321760329794,
+              "ci95": [
+                0.9925033214995634,
+                1.2437120242233617
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.0583549291858116,
+              "ci95": [
+                0.7501064599418088,
+                1.4193656553863865
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9824179620140807,
+              "ci95": [
+                0.8622181309059431,
+                1.0850338803551705
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 8.62423642465654,
+              "ci95": [
+                7.698932000547279,
+                9.584711591858417
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 5.790080831006055,
+              "ci95": [
+                5.028529616126496,
+                6.753300442920646
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 2.834155593650487,
+              "ci95": [
+                1.44443639621948,
+                4.172030808605161
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.4808001307461699,
+              "ci95": [
+                0.10688042752171009,
+                0.9127784138803984
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.5656001324814628,
+              "ci95": [
+                0.32685119330869156,
+                0.7982929720428892
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.6723468055027111,
+              "ci95": [
+                0.29046254870325694,
+                1.1526152499483588
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.4388323991285502,
+              "ci95": [
+                0.21126587050791606,
+                0.678353355016174
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.5479804233585512,
+              "ci95": [
+                0.2068313752087899,
+                1.0329798051239334
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 0.8500707534079791,
+              "ci95": [
+                0.16743526700031447,
+                2.107066871272749
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.0772959881719288,
+              "ci95": [
+                0.6913208758845449,
+                1.6461793215190863
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.5321266315747937,
+              "ci95": [
+                0.6295524316058542,
+                3.7536768141402668
+              ]
+            }
+          }
+        }
+      }
+    },
+    "instances": [
+      {
+        "name": "dmu16",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.67779632721202,
+        "full_rest_critical_pct": 5.564830272676683,
+        "full_critical_difference_pp": 1.1129660545353373,
+        "basic_full_high_rate": 2.035564188750688,
+        "basic_full_rest_rate": 0.6570378691921747,
+        "strong_full_high_rate": 0.8389716716379877,
+        "strong_full_rest_rate": 1.0559020415630747,
+        "second_half_high_critical_pct": 4.013377926421405,
+        "second_half_rest_critical_pct": 5.797101449275362,
+        "second_half_critical_difference_pp": -1.7837235228539576,
+        "basic_second_half_high_rate": 0.8392586548548782,
+        "basic_second_half_rest_rate": 0.7567674195486295,
+        "strong_second_half_high_rate": 0.2513269934353913,
+        "strong_second_half_rest_rate": 1.1519153865788767
+      },
+      {
+        "name": "dmu17",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 5.119643850862548,
+        "full_critical_difference_pp": 4.8970506399554825,
+        "basic_full_high_rate": 3.232714123067303,
+        "basic_full_rest_rate": 0.25798789108663633,
+        "strong_full_high_rate": 1.4135481276580188,
+        "strong_full_rest_rate": 0.8643765562230643,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 5.351170568561873,
+        "second_half_critical_difference_pp": 5.351170568561873,
+        "basic_second_half_high_rate": 1.6356051384473567,
+        "basic_second_half_rest_rate": 0.5168386179294153,
+        "strong_second_half_high_rate": 1.0448453482410955,
+        "strong_second_half_rest_rate": 0.29945723376380307
+      },
+      {
+        "name": "dmu18",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.342237061769616,
+        "full_rest_critical_pct": 6.455203116304952,
+        "full_critical_difference_pp": -1.1129660545353364,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.335559265442404,
+        "strong_full_high_rate": 0.9723808686992942,
+        "strong_full_rest_rate": 1.011432309209306,
+        "second_half_high_critical_pct": 6.688963210702341,
+        "second_half_rest_critical_pct": 6.243032329988852,
+        "second_half_critical_difference_pp": 0.4459308807134894,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "dmu19",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.357859531772576,
+        "full_rest_critical_pct": 6.688963210702341,
+        "full_critical_difference_pp": 0.6688963210702346,
+        "basic_full_high_rate": 2.0142046522114914,
+        "basic_full_rest_rate": 0.6663910914033044,
+        "strong_full_high_rate": 0.7292827945001858,
+        "strong_full_rest_rate": 1.0946983773070729,
+        "second_half_high_critical_pct": 8.053691275167784,
+        "second_half_rest_critical_pct": 6.7114093959731544,
+        "second_half_critical_difference_pp": 1.3422818791946298,
+        "basic_second_half_high_rate": 1.8399819018173593,
+        "basic_second_half_rest_rate": 0.2940954679134304,
+        "strong_second_half_high_rate": 0.5499627143922446,
+        "strong_second_half_rest_rate": 0.2858563261247825
+      },
+      {
+        "name": "dmu20",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 4.674457429048414,
+        "full_rest_critical_pct": 6.900389538119088,
+        "full_critical_difference_pp": -2.2259321090706736,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.335559265442404,
+        "strong_full_high_rate": 0.8454951801389413,
+        "strong_full_rest_rate": 1.0537275387294236,
+        "second_half_high_critical_pct": 5.351170568561873,
+        "second_half_rest_critical_pct": 8.918617614269788,
+        "second_half_critical_difference_pp": -3.5674470457079153,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 1.4492753623188406,
+        "strong_second_half_high_rate": 1.3917358938396807,
+        "strong_second_half_rest_rate": 0.8379185097277663
+      },
+      {
+        "name": "dmu36",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.605605605605605,
+        "full_rest_critical_pct": 5.872539205872539,
+        "full_critical_difference_pp": -0.2669336002669338,
+        "basic_full_high_rate": 1.2451475866110011,
+        "basic_full_rest_rate": 0.9196188057976676,
+        "strong_full_high_rate": 0.9114805862773343,
+        "strong_full_rest_rate": 1.0308411392422232,
+        "second_half_high_critical_pct": 6.4128256513026045,
+        "second_half_rest_critical_pct": 5.878423513694055,
+        "second_half_critical_difference_pp": 0.5344021376085495,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 1.2436797714670533,
+        "strong_second_half_high_rate": 0.9612721377714779,
+        "strong_second_half_rest_rate": 0.9232557255432273
+      },
+      {
+        "name": "dmu37",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.4128256513026045,
+        "full_rest_critical_pct": 4.943219772879091,
+        "full_critical_difference_pp": 1.469605878423513,
+        "basic_full_high_rate": 1.9855094804994604,
+        "basic_full_rest_rate": 0.6063408869020092,
+        "strong_full_high_rate": 0.9372591336519193,
+        "strong_full_rest_rate": 1.0235856328040696,
+        "second_half_high_critical_pct": 6.425702811244979,
+        "second_half_rest_critical_pct": 5.087014725568943,
+        "second_half_critical_difference_pp": 1.3386880856760364,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "dmu38",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.414829659318638,
+        "full_rest_critical_pct": 5.544422177688711,
+        "full_critical_difference_pp": 1.8704074816299272,
+        "basic_full_high_rate": 0.683477637385453,
+        "basic_full_rest_rate": 1.1081794648928918,
+        "strong_full_high_rate": 1.4830175150816431,
+        "strong_full_rest_rate": 0.841666172327495,
+        "second_half_high_critical_pct": 9.236947791164658,
+        "second_half_rest_critical_pct": 6.291834002677376,
+        "second_half_critical_difference_pp": 2.945113788487282,
+        "basic_second_half_high_rate": 0.8321574586634828,
+        "basic_second_half_rest_rate": 0.3463015511208282,
+        "strong_second_half_high_rate": 0.8321574586634828,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "dmu39",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.008008008008009,
+        "full_rest_critical_pct": 5.739072405739072,
+        "full_critical_difference_pp": 2.268935602268937,
+        "basic_full_high_rate": 1.6790984532920017,
+        "basic_full_rest_rate": 0.7749685169040007,
+        "strong_full_high_rate": 1.0578935310118105,
+        "strong_full_rest_rate": 0.9820368243307311,
+        "second_half_high_critical_pct": 9.619238476953909,
+        "second_half_rest_critical_pct": 5.61122244488978,
+        "second_half_critical_difference_pp": 4.008016032064129,
+        "basic_second_half_high_rate": 2.6596972747337992,
+        "basic_second_half_rest_rate": 0.8373121050087886,
+        "strong_second_half_high_rate": 1.68693762332653,
+        "strong_second_half_rest_rate": 1.161565322144545
+      },
+      {
+        "name": "dmu40",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.406406406406406,
+        "full_rest_critical_pct": 5.739072405739072,
+        "full_critical_difference_pp": 0.6673340006673341,
+        "basic_full_high_rate": 1.065528338255611,
+        "basic_full_rest_rate": 0.9794918885827977,
+        "strong_full_high_rate": 0.6618188436370255,
+        "strong_full_rest_rate": 1.1140617201223262,
+        "second_half_high_critical_pct": 9.619238476953909,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 4.275217100868404,
+        "basic_second_half_high_rate": 0.1457460375296047,
+        "basic_second_half_rest_rate": 0.6713150819545427,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.7198970944644109
+      },
+      {
+        "name": "dmu56",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.937605396290051,
+        "full_rest_critical_pct": 10.736368746486791,
+        "full_critical_difference_pp": -1.7987633501967402,
+        "basic_full_high_rate": 1.659589352583493,
+        "basic_full_rest_rate": 0.6585864316456636,
+        "strong_full_high_rate": 1.4434698296061004,
+        "strong_full_rest_rate": 0.8679159027788548,
+        "second_half_high_critical_pct": 11.262798634812286,
+        "second_half_rest_critical_pct": 12.627986348122866,
+        "second_half_critical_difference_pp": -1.3651877133105792,
+        "basic_second_half_high_rate": 1.1547502178436695,
+        "basic_second_half_rest_rate": 0.22800800479715766,
+        "strong_second_half_high_rate": 1.8668300597849599,
+        "strong_second_half_rest_rate": 0.5665992988470141
+      },
+      {
+        "name": "dmu57",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.06711409395973,
+        "full_rest_critical_pct": 9.395973154362416,
+        "full_critical_difference_pp": 0.6711409395973149,
+        "basic_full_high_rate": 0.6886642017277936,
+        "basic_full_rest_rate": 1.0032067569698775,
+        "strong_full_high_rate": 1.9235211487435617,
+        "strong_full_rest_rate": 0.701108162946777,
+        "second_half_high_critical_pct": 12.162162162162163,
+        "second_half_rest_critical_pct": 9.90990990990991,
+        "second_half_critical_difference_pp": 2.2522522522522532,
+        "basic_second_half_high_rate": 0.6906710888434127,
+        "basic_second_half_rest_rate": 0.3457765859854633,
+        "strong_second_half_high_rate": 1.9534883720930232,
+        "strong_second_half_rest_rate": 0.34946574481458204
+      },
+      {
+        "name": "dmu58",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 12.121212121212121,
+        "full_rest_critical_pct": 8.529741863075197,
+        "full_critical_difference_pp": 3.5914702581369244,
+        "basic_full_high_rate": 1.5444746782647971,
+        "basic_full_rest_rate": 0.7124982242183828,
+        "strong_full_high_rate": 1.490790550959621,
+        "strong_full_rest_rate": 0.8498711631481398,
+        "second_half_high_critical_pct": 14.965986394557824,
+        "second_half_rest_critical_pct": 9.523809523809524,
+        "second_half_critical_difference_pp": 5.4421768707483,
+        "basic_second_half_high_rate": 1.0067929082920581,
+        "basic_second_half_rest_rate": 0.4876959799426442,
+        "strong_second_half_high_rate": 1.798272765098083,
+        "strong_second_half_rest_rate": 0.28009214625681206
+      },
+      {
+        "name": "dmu59",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 12.687813021702837,
+        "full_rest_critical_pct": 9.794101279910963,
+        "full_critical_difference_pp": 2.893711741791874,
+        "basic_full_high_rate": 1.6890444565261244,
+        "basic_full_rest_rate": 0.7725444466003626,
+        "strong_full_high_rate": 1.264622967461031,
+        "strong_full_rest_rate": 0.914018276288727,
+        "second_half_high_critical_pct": 14.715719063545151,
+        "second_half_rest_critical_pct": 10.256410256410255,
+        "second_half_critical_difference_pp": 4.459308807134896,
+        "basic_second_half_high_rate": 0.16626191639950583,
+        "basic_second_half_rest_rate": 0.5059699060799777,
+        "strong_second_half_high_rate": 0.0294020360909993,
+        "strong_second_half_rest_rate": 0.4099950588244903
+      },
+      {
+        "name": "dmu60",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.710217755443885,
+        "full_rest_critical_pct": 11.390284757118927,
+        "full_critical_difference_pp": -2.6800670016750416,
+        "basic_full_high_rate": 1.5397247676289947,
+        "basic_full_rest_rate": 0.71731205044832,
+        "strong_full_high_rate": 1.6791891599215703,
+        "strong_full_rest_rate": 0.7803037808636643,
+        "second_half_high_critical_pct": 10.774410774410773,
+        "second_half_rest_critical_pct": 10.774410774410773,
+        "second_half_critical_difference_pp": 0.0,
+        "basic_second_half_high_rate": 0.6786822473096983,
+        "basic_second_half_rest_rate": 0.3978785678132084,
+        "strong_second_half_high_rate": 1.911828046628597,
+        "strong_second_half_rest_rate": 0.39150483900598526
+      },
+      {
+        "name": "dmu76",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 11.911911911911911,
+        "full_rest_critical_pct": 7.640974307640974,
+        "full_critical_difference_pp": 4.270937604270937,
+        "basic_full_high_rate": 1.3346680013346681,
+        "basic_full_rest_rate": 0.8897786675564454,
+        "strong_full_high_rate": 1.1171797004853206,
+        "strong_full_rest_rate": 0.9622747678395611,
+        "second_half_high_critical_pct": 14.228456913827655,
+        "second_half_rest_critical_pct": 8.617234468937877,
+        "second_half_critical_difference_pp": 5.611222444889778,
+        "basic_second_half_high_rate": 1.9210943354312058,
+        "basic_second_half_rest_rate": 0.09803630159095188,
+        "strong_second_half_high_rate": 1.1222978047881595,
+        "strong_second_half_rest_rate": 0.550041441934973
+      },
+      {
+        "name": "dmu77",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 13.213213213213212,
+        "full_rest_critical_pct": 10.276943610276943,
+        "full_critical_difference_pp": 2.936269602936269,
+        "basic_full_high_rate": 1.9840214862026513,
+        "basic_full_rest_rate": 0.6733275059337843,
+        "strong_full_high_rate": 1.4822830707307242,
+        "strong_full_rest_rate": 0.8405736444244266,
+        "second_half_high_critical_pct": 14.428857715430862,
+        "second_half_rest_critical_pct": 9.352037408149632,
+        "second_half_critical_difference_pp": 5.0768203072812295,
+        "basic_second_half_high_rate": 0.8536446770883312,
+        "basic_second_half_rest_rate": 0.5135581230033415,
+        "strong_second_half_high_rate": 1.007594447181202,
+        "strong_second_half_rest_rate": 0.5533438608975966
+      },
+      {
+        "name": "dmu78",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.008008008008009,
+        "full_rest_critical_pct": 8.80880880880881,
+        "full_critical_difference_pp": -0.8008008008008005,
+        "basic_full_high_rate": 0.2096930617808183,
+        "basic_full_rest_rate": 1.264770314074395,
+        "strong_full_high_rate": 1.2148070400497584,
+        "strong_full_rest_rate": 0.9297323213180818,
+        "second_half_high_critical_pct": 11.22244488977956,
+        "second_half_rest_critical_pct": 9.084836339345358,
+        "second_half_critical_difference_pp": 2.1376085504342015,
+        "basic_second_half_high_rate": 0.3914410562100847,
+        "basic_second_half_rest_rate": 0.3999506443885648,
+        "strong_second_half_high_rate": 0.7159950969900967,
+        "strong_second_half_rest_rate": 0.48900389776316383
+      },
+      {
+        "name": "dmu79",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.80880880880881,
+        "full_rest_critical_pct": 8.408408408408409,
+        "full_critical_difference_pp": 0.40040040040040026,
+        "basic_full_high_rate": 0.7329984446689252,
+        "basic_full_rest_rate": 1.0903351864450261,
+        "strong_full_high_rate": 1.002490585823919,
+        "strong_full_rest_rate": 1.0005044727266947,
+        "second_half_high_critical_pct": 12.024048096192384,
+        "second_half_rest_critical_pct": 8.016032064128256,
+        "second_half_critical_difference_pp": 4.008016032064129,
+        "basic_second_half_high_rate": 1.2542246965326536,
+        "basic_second_half_rest_rate": 0.4027887965098771,
+        "strong_second_half_high_rate": 0.644145433724592,
+        "strong_second_half_rest_rate": 0.852896268727932
+      },
+      {
+        "name": "dmu80",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.819639278557114,
+        "full_rest_critical_pct": 8.884435537742151,
+        "full_critical_difference_pp": 0.9352037408149627,
+        "basic_full_high_rate": 1.295620234917707,
+        "basic_full_rest_rate": 0.8695161245789955,
+        "strong_full_high_rate": 1.5549872453829743,
+        "strong_full_rest_rate": 0.8176762622270514,
+        "second_half_high_critical_pct": 9.236947791164658,
+        "second_half_rest_critical_pct": 10.307898259705489,
+        "second_half_critical_difference_pp": -1.0709504685408309,
+        "basic_second_half_high_rate": 0.8324476189768326,
+        "basic_second_half_rest_rate": 0.4467799224865739,
+        "strong_second_half_high_rate": 1.7932043069330208,
+        "strong_second_half_rest_rate": 0.2572529385473532
+      },
+      {
+        "name": "ta41",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.348914858096828,
+        "full_rest_critical_pct": 5.342237061769616,
+        "full_critical_difference_pp": 4.006677796327212,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.335559265442404,
+        "strong_full_high_rate": 1.197695083203188,
+        "strong_full_rest_rate": 0.9363275710413413,
+        "second_half_high_critical_pct": 13.377926421404682,
+        "second_half_rest_critical_pct": 5.351170568561873,
+        "second_half_critical_difference_pp": 8.02675585284281,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.5571837396131435,
+        "strong_second_half_high_rate": 0.5178552163124394,
+        "strong_second_half_rest_rate": 0.005753946847915992
+      },
+      {
+        "name": "ta42",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.013355592654424,
+        "full_rest_critical_pct": 7.122982749026155,
+        "full_critical_difference_pp": 0.8903728436282687,
+        "basic_full_high_rate": 1.4195087049844979,
+        "basic_full_rest_rate": 0.862389697114238,
+        "strong_full_high_rate": 0.7076232862248537,
+        "strong_full_rest_rate": 1.099684836700786,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 6.688963210702341,
+        "second_half_critical_difference_pp": 1.3377926421404682,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 1.136486701704093,
+        "strong_second_half_high_rate": 0.07662774083859483,
+        "strong_second_half_rest_rate": 1.2196582083476346
+      },
+      {
+        "name": "ta43",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 16.026711185308848,
+        "full_rest_critical_pct": 8.681135225375627,
+        "full_critical_difference_pp": 7.345575959933221,
+        "basic_full_high_rate": 1.6197208112812134,
+        "basic_full_rest_rate": 0.7956523283486663,
+        "strong_full_high_rate": 1.1286416327682287,
+        "strong_full_rest_rate": 0.9593453878529943,
+        "second_half_high_critical_pct": 17.391304347826086,
+        "second_half_rest_critical_pct": 5.797101449275362,
+        "second_half_critical_difference_pp": 11.594202898550723,
+        "basic_second_half_high_rate": 2.271401124315093,
+        "basic_second_half_rest_rate": 0.7058990962783748,
+        "strong_second_half_high_rate": 0.4748221772104197,
+        "strong_second_half_rest_rate": 1.1305289933581422
+      },
+      {
+        "name": "ta44",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.345575959933222,
+        "full_rest_critical_pct": 6.232609905397886,
+        "full_critical_difference_pp": 1.1129660545353364,
+        "basic_full_high_rate": 2.7348485373270806,
+        "basic_full_rest_rate": 0.42394308633337724,
+        "strong_full_high_rate": 1.4976417005689096,
+        "strong_full_rest_rate": 0.8363453652527676,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 5.797101449275362,
+        "second_half_critical_difference_pp": 2.229654403567447,
+        "basic_second_half_high_rate": 0.46628457236431253,
+        "basic_second_half_rest_rate": 0.8271000152652688,
+        "strong_second_half_high_rate": 1.188427444231581,
+        "strong_second_half_rest_rate": 0.44809559372666175
+      },
+      {
+        "name": "ta45",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.348914858096828,
+        "full_rest_critical_pct": 6.232609905397886,
+        "full_critical_difference_pp": 3.1163049526989424,
+        "basic_full_high_rate": 1.2609006729642571,
+        "basic_full_rest_rate": 0.9152590411209849,
+        "strong_full_high_rate": 1.2679360114959533,
+        "strong_full_rest_rate": 0.9129139282770864,
+        "second_half_high_critical_pct": 12.040133779264215,
+        "second_half_rest_critical_pct": 4.9052396878483835,
+        "second_half_critical_difference_pp": 7.134894091415831,
+        "basic_second_half_high_rate": 0.897401275473109,
+        "basic_second_half_rest_rate": 0.45977966582881513,
+        "strong_second_half_high_rate": 0.7874349096143263,
+        "strong_second_half_rest_rate": 0.8975064561195547
+      },
+      {
+        "name": "ta46",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 18.030050083472453,
+        "full_rest_critical_pct": 16.471897607122983,
+        "full_critical_difference_pp": 1.5581524763494699,
+        "basic_full_high_rate": 0.07764879450246534,
+        "basic_full_rest_rate": 1.3096763339415824,
+        "strong_full_high_rate": 1.1222407716564644,
+        "strong_full_rest_rate": 0.9614790082235826,
+        "second_half_high_critical_pct": 12.040133779264215,
+        "second_half_rest_critical_pct": 10.702341137123746,
+        "second_half_critical_difference_pp": 1.3377926421404691,
+        "basic_second_half_high_rate": 0.1244458271758575,
+        "basic_second_half_rest_rate": 0.9540846750149076,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.8237334324290847
+      },
+      {
+        "name": "ta47",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.013355592654424,
+        "full_rest_critical_pct": 6.010016694490818,
+        "full_critical_difference_pp": 2.003338898163606,
+        "basic_full_high_rate": 1.4985355941889413,
+        "basic_full_rest_rate": 0.8360474007127567,
+        "strong_full_high_rate": 0.9418953228255652,
+        "strong_full_rest_rate": 1.0215941578338823,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 6.243032329988852,
+        "second_half_critical_difference_pp": 4.459308807134894,
+        "basic_second_half_high_rate": 1.3102311455512032,
+        "basic_second_half_rest_rate": 0.9794931864800258,
+        "strong_second_half_high_rate": 0.1886940797232487,
+        "strong_second_half_rest_rate": 0.7112315312645527
+      },
+      {
+        "name": "ta48",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 14.023372287145241,
+        "full_rest_critical_pct": 4.674457429048414,
+        "full_critical_difference_pp": 9.348914858096826,
+        "basic_full_high_rate": 0.2723680791778784,
+        "basic_full_rest_rate": 1.2447699057164445,
+        "strong_full_high_rate": 0.8355634600380869,
+        "strong_full_rest_rate": 1.057038112096375,
+        "second_half_high_critical_pct": 12.040133779264215,
+        "second_half_rest_critical_pct": 6.243032329988852,
+        "second_half_critical_difference_pp": 5.797101449275363,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 1.5507864617299165,
+        "strong_second_half_high_rate": 0.10083864136737197,
+        "strong_second_half_rest_rate": 1.4050184030520496
+      },
+      {
+        "name": "ta49",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.348914858096828,
+        "full_rest_critical_pct": 6.010016694490818,
+        "full_critical_difference_pp": 3.33889816360601,
+        "basic_full_high_rate": 0.1889199746794756,
+        "basic_full_rest_rate": 1.2725859405492455,
+        "strong_full_high_rate": 0.43806343906510853,
+        "strong_full_rest_rate": 1.1895381190873677,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 6.243032329988852,
+        "second_half_critical_difference_pp": 4.459308807134894,
+        "basic_second_half_high_rate": 0.22077521009783754,
+        "basic_second_half_rest_rate": 1.1669546819457128,
+        "strong_second_half_high_rate": 0.23545150501672243,
+        "strong_second_half_rest_rate": 0.9917502787068004
+      },
+      {
+        "name": "ta50",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 6.010016694490818,
+        "full_critical_difference_pp": 4.006677796327213,
+        "basic_full_high_rate": 0.09479521600143247,
+        "basic_full_rest_rate": 1.303960860108593,
+        "strong_full_high_rate": 1.05731775180857,
+        "strong_full_rest_rate": 0.9831200148395474,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 6.688963210702341,
+        "second_half_critical_difference_pp": 1.3377926421404682,
+        "basic_second_half_high_rate": 0.189907472859057,
+        "basic_second_half_rest_rate": 0.8060517181351087,
+        "strong_second_half_high_rate": 0.4937091893613633,
+        "strong_second_half_rest_rate": 0.6742050220311091
+      },
+      {
+        "name": "ta61",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.806806806806807,
+        "full_rest_critical_pct": 6.139472806139472,
+        "full_critical_difference_pp": 0.667334000667335,
+        "basic_full_high_rate": 1.1822166994580787,
+        "basic_full_rest_rate": 0.940595768181975,
+        "strong_full_high_rate": 1.0355182768975872,
+        "strong_full_rest_rate": 0.9894952423688055,
+        "second_half_high_critical_pct": 9.619238476953909,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 4.275217100868404,
+        "basic_second_half_high_rate": 0.6219335222168475,
+        "basic_second_half_rest_rate": 1.1344528136733236,
+        "strong_second_half_high_rate": 0.38007048579918457,
+        "strong_second_half_rest_rate": 1.0423145140856425
+      },
+      {
+        "name": "ta62",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.218436873747494,
+        "full_rest_critical_pct": 5.61122244488978,
+        "full_critical_difference_pp": 3.6072144288577146,
+        "basic_full_high_rate": 1.7868046932310429,
+        "basic_full_rest_rate": 0.7404037796110284,
+        "strong_full_high_rate": 1.5586729013582719,
+        "strong_full_rest_rate": 0.8164477102352854,
+        "second_half_high_critical_pct": 10.441767068273093,
+        "second_half_rest_critical_pct": 5.8902275769745644,
+        "second_half_critical_difference_pp": 4.551539491298528,
+        "basic_second_half_high_rate": 2.003925723343271,
+        "basic_second_half_rest_rate": 0.7501033445301315,
+        "strong_second_half_high_rate": 1.0469227336697216,
+        "strong_second_half_rest_rate": 0.9496676163342829
+      },
+      {
+        "name": "ta63",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.6076076076076085,
+        "full_rest_critical_pct": 5.071738405071739,
+        "full_critical_difference_pp": 2.53586920253587,
+        "basic_full_high_rate": 0.309033866080846,
+        "basic_full_rest_rate": 1.2316567126410527,
+        "strong_full_high_rate": 2.270727102941868,
+        "strong_full_rest_rate": 0.577758967020712,
+        "second_half_high_critical_pct": 8.817635270541082,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 3.4736138944555774,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.14346366110296657,
+        "strong_second_half_high_rate": 0.2689943645680623,
+        "strong_second_half_rest_rate": 0.03586591527574164
+      },
+      {
+        "name": "ta64",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.012024048096192,
+        "full_rest_critical_pct": 5.878423513694055,
+        "full_critical_difference_pp": 0.13360053440213715,
+        "basic_full_high_rate": 1.3360053440213762,
+        "basic_full_rest_rate": 0.8906702293475841,
+        "strong_full_high_rate": 0.6139939453374835,
+        "strong_full_rest_rate": 1.1313406955755483,
+        "second_half_high_critical_pct": 7.228915662650602,
+        "second_half_rest_critical_pct": 6.157965194109773,
+        "second_half_critical_difference_pp": 1.070950468540829,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.9033423667570009,
+        "strong_second_half_high_rate": 0.27343416218063743,
+        "strong_second_half_rest_rate": 0.854481756814492
+      },
+      {
+        "name": "ta65",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.605605605605605,
+        "full_rest_critical_pct": 6.139472806139472,
+        "full_critical_difference_pp": -0.5338672005338667,
+        "basic_full_high_rate": 0.8897786675564453,
+        "basic_full_rest_rate": 1.0380751121491862,
+        "strong_full_high_rate": 0.5313955931239882,
+        "strong_full_rest_rate": 1.1575361369600052,
+        "second_half_high_critical_pct": 6.4128256513026045,
+        "second_half_rest_critical_pct": 7.214428857715431,
+        "second_half_critical_difference_pp": -0.8016032064128265,
+        "basic_second_half_high_rate": 1.11333778668448,
+        "basic_second_half_rest_rate": 0.041234732840165926,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.41234732840165933
+      },
+      {
+        "name": "ta66",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.207207207207207,
+        "full_rest_critical_pct": 8.008008008008009,
+        "full_critical_difference_pp": -0.8008008008008014,
+        "basic_full_high_rate": 0.1327294144973703,
+        "basic_full_rest_rate": 1.290424863168878,
+        "strong_full_high_rate": 0.5198568734480337,
+        "strong_full_rest_rate": 1.1613823768519902,
+        "second_half_high_critical_pct": 6.4128256513026045,
+        "second_half_rest_critical_pct": 5.076820307281229,
+        "second_half_critical_difference_pp": 1.336005344021376,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.5978808445620523,
+        "strong_second_half_high_rate": 0.620024579545832,
+        "strong_second_half_rest_rate": 0.3912059847134416
+      },
+      {
+        "name": "ta67",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.615230460921844,
+        "full_rest_critical_pct": 4.809619238476954,
+        "full_critical_difference_pp": 2.80561122244489,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.3360053440213762,
+        "strong_full_high_rate": 1.2433626376841274,
+        "strong_full_rest_rate": 0.9215511314600001,
+        "second_half_high_critical_pct": 8.032128514056225,
+        "second_half_rest_critical_pct": 4.551539491298527,
+        "second_half_critical_difference_pp": 3.480589022757698,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.8703837730190492,
+        "strong_second_half_high_rate": 1.1725735057016387,
+        "strong_second_half_rest_rate": 0.5081151858040435
+      },
+      {
+        "name": "ta68",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 12.224448897795591,
+        "full_rest_critical_pct": 9.686038744154976,
+        "full_critical_difference_pp": 2.5384101536406156,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.3011096820506685,
+        "strong_full_high_rate": 1.4221992371840455,
+        "strong_full_rest_rate": 0.8619389316266943,
+        "second_half_high_critical_pct": 9.236947791164658,
+        "second_half_rest_critical_pct": 9.236947791164658,
+        "second_half_critical_difference_pp": 0.0,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.8791384443245618,
+        "strong_second_half_high_rate": 2.493846353154554,
+        "strong_second_half_rest_rate": 0.194325689856199
+      },
+      {
+        "name": "ta69",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.207207207207207,
+        "full_rest_critical_pct": 4.938271604938271,
+        "full_critical_difference_pp": 2.268935602268936,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.334668001334668,
+        "strong_full_high_rate": 0.7983443566265652,
+        "strong_full_rest_rate": 1.0685532157924795,
+        "second_half_high_critical_pct": 8.817635270541082,
+        "second_half_rest_critical_pct": 4.542418169672679,
+        "second_half_critical_difference_pp": 4.275217100868403,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.336001344005376,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "ta70",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.008008008008009,
+        "full_rest_critical_pct": 5.071738405071739,
+        "full_critical_difference_pp": 2.93626960293627,
+        "basic_full_high_rate": 0.5338672005338673,
+        "basic_full_rest_rate": 1.156712267823379,
+        "strong_full_high_rate": 0.589478367256145,
+        "strong_full_rest_rate": 1.1381752122492863,
+        "second_half_high_critical_pct": 11.22244488977956,
+        "second_half_rest_critical_pct": 4.542418169672679,
+        "second_half_critical_difference_pp": 6.680026720106881,
+        "basic_second_half_high_rate": 1.068804275217101,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.46760187040748163,
+        "strong_second_half_rest_rate": 0.0
+      }
+    ]
+  },
+  "k512": {
+    "summary": {
+      "bootstrap": {
+        "unit": "instance",
+        "strata": "benchmark and shape",
+        "repeats": 10000,
+        "seed": 20261202
+      },
+      "groups": {
+        "all": {
+          "n": 40,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.073236343627991,
+              "ci95": [
+                7.404924847755153,
+                8.787573197585477
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 6.547549727724944,
+              "ci95": [
+                6.119868315028202,
+                6.992909833248664
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.5256866159030473,
+              "ci95": [
+                0.811398806501462,
+                2.264928985953383
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.8550783462949216,
+              "ci95": [
+                0.6242752456175868,
+                1.0997596381118018
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0483966641367826,
+              "ci95": [
+                0.9669195918832659,
+                1.1250372087162723
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.0966379696575033,
+              "ci95": [
+                0.9368617430128305,
+                1.258830353225109
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9700924728118476,
+              "ci95": [
+                0.9160263798325258,
+                1.0233974562643193
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 8.66882664067388,
+              "ci95": [
+                7.7653297280181866,
+                9.644518973987152
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 6.530348183431483,
+              "ci95": [
+                6.057751514431898,
+                7.009664355664821
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 2.1384784572423965,
+              "ci95": [
+                1.205380569468911,
+                3.0880050466646685
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.521281404409472,
+              "ci95": [
+                0.35022560518570967,
+                0.7099808644178996
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.40392050916586564,
+              "ci95": [
+                0.29747604170824316,
+                0.5204767407406068
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.4434412785647357,
+              "ci95": [
+                0.30251509588712805,
+                0.60605308881735
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.35921771531129504,
+              "ci95": [
+                0.26524649588253735,
+                0.4620051911214506
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.8156057488021166,
+              "ci95": [
+                0.5546292595402796,
+                1.13882073759402
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.2905544347970046,
+              "ci95": [
+                0.815954722555567,
+                1.995461621934271
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.1304468392367368,
+              "ci95": [
+                0.9153934066766878,
+                1.3741691745967912
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.2344638353385584,
+              "ci95": [
+                0.8662709057701352,
+                1.7568474454921486
+              ]
+            }
+          }
+        },
+        "DMU_30x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.889066336964898,
+              "ci95": [
+                7.623742896742139,
+                9.956393319970296
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 7.5093621551905585,
+              "ci95": [
+                6.486984651249578,
+                8.465408502134013
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.3797041817743423,
+              "ci95": [
+                -0.024681805313205008,
+                2.7607160205693995
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.7763627845002101,
+              "ci95": [
+                0.4387195216005038,
+                1.1632664108020219
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0754159644673478,
+              "ci95": [
+                0.9473424287058959,
+                1.1872172528522613
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 0.9751249469505728,
+              "ci95": [
+                0.6782462669390723,
+                1.2632761705935913
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 1.011858390677617,
+              "ci95": [
+                0.9159827684862349,
+                1.1108172024815515
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 9.514950028518749,
+              "ci95": [
+                7.766807450349907,
+                11.253170523669503
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 7.506771706752254,
+              "ci95": [
+                6.298859696000053,
+                8.679107395574665
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 2.0081783217664944,
+              "ci95": [
+                -0.04969891503302653,
+                3.9706110660297984
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.5980251191083035,
+              "ci95": [
+                0.28662710092044325,
+                0.9648276089049763
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.4834842970115208,
+              "ci95": [
+                0.2360933971747372,
+                0.7587889285420356
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.603675135218813,
+              "ci95": [
+                0.3240344095344192,
+                0.9175377927267465
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.49541114725348595,
+              "ci95": [
+                0.26357698436248167,
+                0.7719793205910717
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.7219185972236721,
+              "ci95": [
+                0.36926994015431247,
+                1.2284130630973944
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.236907016018461,
+              "ci95": [
+                0.6103644032716192,
+                2.686987765212046
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 0.9636970508269989,
+              "ci95": [
+                0.6105831503364179,
+                1.3785821154420084
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.218533613071754,
+              "ci95": [
+                0.828764018116895,
+                1.795515702832682
+              ]
+            }
+          }
+        },
+        "DMU_50x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 7.870818157168189,
+              "ci95": [
+                6.888010254743722,
+                8.971986050287086
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 6.883043555820739,
+              "ci95": [
+                6.007062506728505,
+                7.7821957275722715
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 0.9877746013474511,
+              "ci95": [
+                0.0801467862504011,
+                1.8554585866079465
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.9341226889311283,
+              "ci95": [
+                0.45942611064267175,
+                1.438974517991566
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0176627248823538,
+              "ci95": [
+                0.8491350694620196,
+                1.1764250359843804
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.1174153638577098,
+              "ci95": [
+                0.9003140468683469,
+                1.308893484023376
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9627314187301387,
+              "ci95": [
+                0.8990165116459982,
+                1.0350417656145834
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 8.38343936343431,
+              "ci95": [
+                7.257622397753415,
+                9.669706677178262
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 6.645666845125665,
+              "ci95": [
+                5.787584539896392,
+                7.541246491701278
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 1.737772518308645,
+              "ci95": [
+                0.6944002021480922,
+                2.8875958074113415
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.46025999927169164,
+              "ci95": [
+                0.2230431201073819,
+                0.7584816979127809
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.2883502724137994,
+              "ci95": [
+                0.07332176672638116,
+                0.5963625041451899
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.3480697166235577,
+              "ci95": [
+                0.17696186803444428,
+                0.5317324202611453
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.3240856148689739,
+              "ci95": [
+                0.15562874846587768,
+                0.5445373507691876
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.9179098989197201,
+              "ci95": [
+                0.3901075666577553,
+                1.6925320965800184
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.59618368111403,
+              "ci95": [
+                0.6179864852834155,
+                6.6270897475626604
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.1606719611702319,
+              "ci95": [
+                0.8696798105067832,
+                1.4564383065309623
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 1.074005449961981,
+              "ci95": [
+                0.7150895843722663,
+                1.687755239818275
+              ]
+            }
+          }
+        },
+        "TA_30x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 8.616143963461958,
+              "ci95": [
+                7.278797996661102,
+                10.0852591554486
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 5.988650724079337,
+              "ci95": [
+                5.6788069301678945,
+                6.3439065108514185
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 2.6274932393826207,
+              "ci95": [
+                1.0016694490818032,
+                4.319223976043314
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.7440759566923557,
+              "ci95": [
+                0.40442236293822453,
+                1.1019801021283757
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0877572842147585,
+              "ci95": [
+                0.9685068356840658,
+                1.2009695653577237
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.161745587451896,
+              "ci95": [
+                0.8633592830171665,
+                1.4979270871512915
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9485340739615783,
+              "ci95": [
+                0.8364560805749608,
+                1.048035834143458
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 9.502368072546071,
+              "ci95": [
+                7.763237637763462,
+                11.383358398240219
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 5.9769702139121454,
+              "ci95": [
+                5.26793263151594,
+                6.644370122630993
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 3.5253978586339256,
+              "ci95": [
+                1.5161649944258637,
+                5.587652353482515
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.7152982010888109,
+              "ci95": [
+                0.27953003944749877,
+                1.2209550258327029
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.5966558367641929,
+              "ci95": [
+                0.3737855821748297,
+                0.8170755668429917
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.3347315952344503,
+              "ci95": [
+                0.14012962304698337,
+                0.5422279945864364
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.4762345751035288,
+              "ci95": [
+                0.28190231118764103,
+                0.6859098301907505
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.6840459425003961,
+              "ci95": [
+                0.3367465578314877,
+                1.1381160646934256
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.1988455605630943,
+              "ci95": [
+                0.43261828276845915,
+                2.5586333561617676
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.2247800256661672,
+              "ci95": [
+                0.823816852508061,
+                1.7908445573679446
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 0.702871258689445,
+              "ci95": [
+                0.31587919926350283,
+                1.2057995487594655
+              ]
+            }
+          }
+        },
+        "TA_50x20": {
+          "n": 10,
+          "metrics": {
+            "full_high_critical_pct": {
+              "mean": 6.916916916916918,
+              "ci95": [
+                5.285285285285285,
+                8.879129129129126
+              ]
+            },
+            "full_rest_critical_pct": {
+              "mean": 5.809142475809143,
+              "ci95": [
+                4.891474808141474,
+                7.010343677010344
+              ]
+            },
+            "full_critical_difference_pp": {
+              "mean": 1.1077744411077746,
+              "ci95": [
+                -0.4671338004671336,
+                2.9496162829496155
+              ]
+            },
+            "basic_full_high_rate": {
+              "mean": 0.9657519550559922,
+              "ci95": [
+                0.37920123917026377,
+                1.6340751150454798
+              ]
+            },
+            "basic_full_rest_rate": {
+              "mean": 1.0127506829826707,
+              "ci95": [
+                0.7899762963195079,
+                1.2082675882779133
+              ]
+            },
+            "strong_full_high_rate": {
+              "mean": 1.1322659803698352,
+              "ci95": [
+                0.6997068674964881,
+                1.57040927437635
+              ]
+            },
+            "strong_full_rest_rate": {
+              "mean": 0.9572460078780562,
+              "ci95": [
+                0.8111982432092177,
+                1.1014323788358384
+              ]
+            },
+            "second_half_high_critical_pct": {
+              "mean": 7.274549098196394,
+              "ci95": [
+                5.270541082164328,
+                10.080160320641282
+              ]
+            },
+            "second_half_rest_critical_pct": {
+              "mean": 5.991983967935871,
+              "ci95": [
+                5.130093520374081,
+                7.014028056112226
+              ]
+            },
+            "second_half_critical_difference_pp": {
+              "mean": 1.282565130260521,
+              "ci95": [
+                -0.7214428857715431,
+                3.607214428857715
+              ]
+            },
+            "basic_second_half_high_rate": {
+              "mean": 0.31154229816908213,
+              "ci95": [
+                0.03134761142396525,
+                0.6575409975470057
+              ]
+            },
+            "basic_second_half_rest_rate": {
+              "mean": 0.24719163047394926,
+              "ci95": [
+                0.14790750546621273,
+                0.34006154267610017
+              ]
+            },
+            "strong_second_half_high_rate": {
+              "mean": 0.48728866718212194,
+              "ci95": [
+                0.12053417815381022,
+                0.9632405709897371
+              ]
+            },
+            "strong_second_half_rest_rate": {
+              "mean": 0.14113952401919147,
+              "ci95": [
+                0.05103706350557177,
+                0.24103851948181435
+              ]
+            },
+            "basic_full_high_over_rest": {
+              "mean": 0.9535929931063964,
+              "ci95": [
+                0.3138387927020488,
+                2.068511581796669
+              ]
+            },
+            "basic_second_half_high_over_rest": {
+              "mean": 1.260327048985239,
+              "ci95": [
+                0.13979660129737354,
+                3.2676600638296303
+              ]
+            },
+            "strong_full_high_over_rest": {
+              "mean": 1.1828369834414338,
+              "ci95": [
+                0.6352699289243777,
+                1.9359130629163888
+              ]
+            },
+            "strong_second_half_high_over_rest": {
+              "mean": 3.4525316035206606,
+              "ci95": [
+                0.6399764426111307,
+                14.42834247763043
+              ]
+            }
+          }
+        }
+      }
+    },
+    "instances": [
+      {
+        "name": "dmu16",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 4.682274247491638,
+        "full_rest_critical_pct": 6.688963210702341,
+        "full_critical_difference_pp": -2.006688963210703,
+        "basic_full_high_rate": 0.18742022522740862,
+        "basic_full_rest_rate": 1.2753192337313322,
+        "strong_full_high_rate": 0.9669537491118929,
+        "strong_full_rest_rate": 1.0154747257698373,
+        "second_half_high_critical_pct": 4.026845637583892,
+        "second_half_rest_critical_pct": 6.7114093959731544,
+        "second_half_critical_difference_pp": -2.6845637583892623,
+        "basic_second_half_high_rate": 0.37609830431540386,
+        "basic_second_half_rest_rate": 1.24933804536956,
+        "strong_second_half_high_rate": 1.6274298431686198,
+        "strong_second_half_rest_rate": 1.5091977605452587
+      },
+      {
+        "name": "dmu17",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.348914858096828,
+        "full_rest_critical_pct": 6.67779632721202,
+        "full_critical_difference_pp": 2.671118530884808,
+        "basic_full_high_rate": 1.5179771163320983,
+        "basic_full_rest_rate": 0.8295668933317046,
+        "strong_full_high_rate": 0.29981942693604985,
+        "strong_full_rest_rate": 1.2356194564637206,
+        "second_half_high_critical_pct": 9.364548494983277,
+        "second_half_rest_critical_pct": 5.351170568561873,
+        "second_half_critical_difference_pp": 4.013377926421404,
+        "basic_second_half_high_rate": 1.09633738477853,
+        "basic_second_half_rest_rate": 0.9440683035592898,
+        "strong_second_half_high_rate": 0.16381134393556754,
+        "strong_second_half_rest_rate": 0.6552453757422702
+      },
+      {
+        "name": "dmu18",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.357859531772576,
+        "full_rest_critical_pct": 6.243032329988852,
+        "full_critical_difference_pp": 1.114827201783724,
+        "basic_full_high_rate": 0.23608105449537672,
+        "basic_full_rest_rate": 1.259098957308676,
+        "strong_full_high_rate": 0.6232539838677945,
+        "strong_full_rest_rate": 1.1300413141845367,
+        "second_half_high_critical_pct": 9.395973154362416,
+        "second_half_rest_critical_pct": 5.369127516778524,
+        "second_half_critical_difference_pp": 4.026845637583892,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "dmu19",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.364548494983277,
+        "full_rest_critical_pct": 6.465997770345597,
+        "full_critical_difference_pp": 2.89855072463768,
+        "basic_full_high_rate": 1.863354037267081,
+        "basic_full_rest_rate": 0.716674629718108,
+        "strong_full_high_rate": 0.16502376342193276,
+        "strong_full_rest_rate": 1.2827847209998238,
+        "second_half_high_critical_pct": 12.080536912751679,
+        "second_half_rest_critical_pct": 6.263982102908278,
+        "second_half_critical_difference_pp": 5.816554809843401,
+        "basic_second_half_high_rate": 1.8944027506860186,
+        "basic_second_half_rest_rate": 0.19836678017654644,
+        "strong_second_half_high_rate": 0.2384316495937831,
+        "strong_second_half_rest_rate": 0.08830801836806781
+      },
+      {
+        "name": "dmu20",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 4.451864218141346,
+        "full_critical_difference_pp": 5.5648302726766845,
+        "basic_full_high_rate": 0.5205526270818819,
+        "basic_full_rest_rate": 1.1620417230817768,
+        "strong_full_high_rate": 1.0411052541637638,
+        "strong_full_rest_rate": 0.9885241807211493,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 4.9052396878483835,
+        "second_half_critical_difference_pp": 5.797101449275362,
+        "basic_second_half_high_rate": 1.0428462328496564,
+        "basic_second_half_rest_rate": 1.0639138335132858,
+        "strong_second_half_high_rate": 1.1376504358359887,
+        "strong_second_half_rest_rate": 0.8269033260474549
+      },
+      {
+        "name": "dmu36",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.207207207207207,
+        "full_rest_critical_pct": 4.938271604938271,
+        "full_critical_difference_pp": 2.268935602268936,
+        "basic_full_high_rate": 0.8326590605071617,
+        "basic_full_rest_rate": 1.057114981165614,
+        "strong_full_high_rate": 1.3250139832418313,
+        "strong_full_rest_rate": 0.8929966735873908,
+        "second_half_high_critical_pct": 5.61122244488978,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 0.2672010688042752,
+        "basic_second_half_high_rate": 1.5365269417678031,
+        "basic_second_half_rest_rate": 0.2657515150856263,
+        "strong_second_half_high_rate": 0.7102813221379467,
+        "strong_second_half_rest_rate": 0.5411667216289118
+      },
+      {
+        "name": "dmu37",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.605605605605605,
+        "full_rest_critical_pct": 5.071738405071739,
+        "full_critical_difference_pp": 0.5338672005338667,
+        "basic_full_high_rate": 0.3680979290735388,
+        "basic_full_rest_rate": 1.2119686916434882,
+        "strong_full_high_rate": 1.5249771347332322,
+        "strong_full_rest_rate": 0.8263422897569239,
+        "second_half_high_critical_pct": 8.016032064128256,
+        "second_half_rest_critical_pct": 4.275217100868404,
+        "second_half_critical_difference_pp": 3.7408149632598517,
+        "basic_second_half_high_rate": 0.496302172825952,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "dmu38",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.6076076076076085,
+        "full_rest_critical_pct": 5.739072405739072,
+        "full_critical_difference_pp": 1.8685352018685366,
+        "basic_full_high_rate": 0.6901488382969865,
+        "basic_full_rest_rate": 1.104618388569006,
+        "strong_full_high_rate": 1.3517791295569075,
+        "strong_full_rest_rate": 0.8840749581490323,
+        "second_half_high_critical_pct": 7.214428857715431,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 1.8704074816299263,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.449141397705192,
+        "strong_second_half_high_rate": 0.3311466237317941,
+        "strong_second_half_rest_rate": 0.33875918979459396
+      },
+      {
+        "name": "dmu39",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 11.21121121121121,
+        "full_rest_critical_pct": 8.80880880880881,
+        "full_critical_difference_pp": 2.4024024024024015,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.3346680013346681,
+        "strong_full_high_rate": 1.263833666068303,
+        "strong_full_rest_rate": 0.9133901126452337,
+        "second_half_high_critical_pct": 8.016032064128256,
+        "second_half_rest_critical_pct": 6.4128256513026045,
+        "second_half_critical_difference_pp": 1.6032064128256511,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.3657221332795946,
+        "strong_second_half_high_rate": 0.40304071830812466,
+        "strong_second_half_rest_rate": 0.23137522717688636
+      },
+      {
+        "name": "dmu40",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.61122244488978,
+        "full_rest_critical_pct": 5.344021376085505,
+        "full_critical_difference_pp": 0.2672010688042752,
+        "basic_full_high_rate": 1.0977368750239331,
+        "basic_full_rest_rate": 0.9190355232758511,
+        "strong_full_high_rate": 0.7828821124201695,
+        "strong_full_rest_rate": 1.0750446398813198,
+        "second_half_high_critical_pct": 6.425702811244979,
+        "second_half_rest_critical_pct": 5.622489959839357,
+        "second_half_critical_difference_pp": 0.8032128514056218,
+        "basic_second_half_high_rate": 0.6309740021657756,
+        "basic_second_half_rest_rate": 1.5348016268897247,
+        "strong_second_half_high_rate": 0.886774273314063,
+        "strong_second_half_rest_rate": 1.1653123463421984
+      },
+      {
+        "name": "dmu56",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.700167504187604,
+        "full_rest_critical_pct": 9.380234505862646,
+        "full_critical_difference_pp": -2.6800670016750416,
+        "basic_full_high_rate": 0.5486751342011897,
+        "basic_full_rest_rate": 1.1301769858332198,
+        "strong_full_high_rate": 1.8321204918089757,
+        "strong_full_rest_rate": 0.729326670234529,
+        "second_half_high_critical_pct": 5.387205387205387,
+        "second_half_rest_critical_pct": 8.529741863075197,
+        "second_half_critical_difference_pp": -3.14253647586981,
+        "basic_second_half_high_rate": 0.14139646685578444,
+        "basic_second_half_rest_rate": 0.1590710252127575,
+        "strong_second_half_high_rate": 0.8047277756821325,
+        "strong_second_half_rest_rate": 0.14343527483223195
+      },
+      {
+        "name": "dmu57",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 8.235948803561492,
+        "full_critical_difference_pp": 1.7807456872565393,
+        "basic_full_high_rate": 0.6131092898794748,
+        "basic_full_rest_rate": 1.1311895021492457,
+        "strong_full_high_rate": 1.20002682412901,
+        "strong_full_rest_rate": 0.9355503240660672,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 10.256410256410255,
+        "second_half_critical_difference_pp": -2.229654403567446,
+        "basic_second_half_high_rate": 0.28900449705906384,
+        "basic_second_half_rest_rate": 0.29817924299744686,
+        "strong_second_half_high_rate": 0.5430363367673782,
+        "strong_second_half_rest_rate": 0.46761462332746456
+      },
+      {
+        "name": "dmu58",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.684474123539232,
+        "full_rest_critical_pct": 9.126321647189762,
+        "full_critical_difference_pp": 1.5581524763494699,
+        "basic_full_high_rate": 1.494972824381488,
+        "basic_full_rest_rate": 0.8372349906485747,
+        "strong_full_high_rate": 1.4577736931000178,
+        "strong_full_rest_rate": 0.8496347010757314,
+        "second_half_high_critical_pct": 12.040133779264215,
+        "second_half_rest_critical_pct": 9.810479375696767,
+        "second_half_critical_difference_pp": 2.229654403567448,
+        "basic_second_half_high_rate": 0.19991450197399852,
+        "basic_second_half_rest_rate": 0.5569944929212663,
+        "strong_second_half_high_rate": 0.9049197667187354,
+        "strong_second_half_rest_rate": 0.45637728494689467
+      },
+      {
+        "name": "dmu59",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.702341137123746,
+        "full_rest_critical_pct": 9.587513935340022,
+        "full_critical_difference_pp": 1.114827201783724,
+        "basic_full_high_rate": 0.4983469718623132,
+        "basic_full_rest_rate": 1.1716769848530306,
+        "strong_full_high_rate": 1.1072456875830305,
+        "strong_full_rest_rate": 0.9687107462794581,
+        "second_half_high_critical_pct": 13.422818791946309,
+        "second_half_rest_critical_pct": 9.843400447427292,
+        "second_half_critical_difference_pp": 3.5794183445190164,
+        "basic_second_half_high_rate": 0.6441529477708215,
+        "basic_second_half_rest_rate": 0.06524569452558966,
+        "strong_second_half_high_rate": 0.3298652531560221,
+        "strong_second_half_rest_rate": 0.3464622470255075
+      },
+      {
+        "name": "dmu60",
+        "benchmark": "DMU",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 8.235948803561492,
+        "full_critical_difference_pp": 1.7807456872565393,
+        "basic_full_high_rate": 0.28313856427378964,
+        "basic_full_rest_rate": 1.2411797440178074,
+        "strong_full_high_rate": 1.0579265953832608,
+        "strong_full_rest_rate": 0.9829170669813171,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 8.02675585284281,
+        "second_half_critical_difference_pp": 2.6755852842809364,
+        "basic_second_half_high_rate": 0.2960981047937569,
+        "basic_second_half_rest_rate": 0.29966555183946486,
+        "strong_second_half_high_rate": 0.28687894732990343,
+        "strong_second_half_rest_rate": 0.4605675616997089
+      },
+      {
+        "name": "dmu76",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.60960960960961,
+        "full_rest_critical_pct": 6.539873206539873,
+        "full_critical_difference_pp": 3.0697364030697365,
+        "basic_full_high_rate": 2.154080686190778,
+        "basic_full_rest_rate": 0.616641105937742,
+        "strong_full_high_rate": 0.504474829514533,
+        "strong_full_rest_rate": 1.1665097248298237,
+        "second_half_high_critical_pct": 11.22244488977956,
+        "second_half_rest_critical_pct": 6.6800267201068815,
+        "second_half_critical_difference_pp": 4.542418169672678,
+        "basic_second_half_high_rate": 0.7795407328418303,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.37484533209705095
+      },
+      {
+        "name": "dmu77",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.207207207207207,
+        "full_rest_critical_pct": 8.80880880880881,
+        "full_critical_difference_pp": -1.601601601601602,
+        "basic_full_high_rate": 0.07187757979732637,
+        "basic_full_rest_rate": 1.3107088080688925,
+        "strong_full_high_rate": 1.3011504724211904,
+        "strong_full_rest_rate": 0.9009511771942711,
+        "second_half_high_critical_pct": 8.817635270541082,
+        "second_half_rest_critical_pct": 8.817635270541082,
+        "second_half_critical_difference_pp": 0.0,
+        "basic_second_half_high_rate": 0.14389920284073957,
+        "basic_second_half_rest_rate": 0.03385863596252695,
+        "strong_second_half_high_rate": 0.08857493993511886,
+        "strong_second_half_rest_rate": 0.08723289539064735
+      },
+      {
+        "name": "dmu78",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 7.221664994984955,
+        "full_rest_critical_pct": 7.622868605817453,
+        "full_critical_difference_pp": -0.4012036108324972,
+        "basic_full_high_rate": 0.14400463493987806,
+        "basic_full_rest_rate": 1.2787388319661266,
+        "strong_full_high_rate": 1.3365249121597924,
+        "strong_full_rest_rate": 0.8918370653883942,
+        "second_half_high_critical_pct": 7.2434607645875255,
+        "second_half_rest_critical_pct": 7.511737089201878,
+        "second_half_critical_difference_pp": -0.26827632461435247,
+        "basic_second_half_high_rate": 0.2888785131490109,
+        "basic_second_half_rest_rate": 0.008957473275938323,
+        "strong_second_half_high_rate": 0.1481280319956549,
+        "strong_second_half_rest_rate": 0.13660696284043733
+      },
+      {
+        "name": "dmu79",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.008008008008009,
+        "full_rest_critical_pct": 8.274941608274942,
+        "full_critical_difference_pp": -0.2669336002669329,
+        "basic_full_high_rate": 2.1275006349633214,
+        "basic_full_rest_rate": 0.6255011230135608,
+        "strong_full_high_rate": 0.6373895262784152,
+        "strong_full_rest_rate": 1.1222048259085295,
+        "second_half_high_critical_pct": 8.817635270541082,
+        "second_half_rest_critical_pct": 8.550434201736808,
+        "second_half_critical_difference_pp": 0.2672010688042743,
+        "basic_second_half_high_rate": 0.49352436215715006,
+        "basic_second_half_rest_rate": 0.17846638550733307,
+        "strong_second_half_high_rate": 0.5780792353938646,
+        "strong_second_half_rest_rate": 0.2983174325859696
+      },
+      {
+        "name": "dmu80",
+        "benchmark": "DMU",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.418837675350701,
+        "full_rest_critical_pct": 7.682030728122912,
+        "full_critical_difference_pp": 1.7368069472277892,
+        "basic_full_high_rate": 1.8551206505183588,
+        "basic_full_rest_rate": 0.7176317938485898,
+        "strong_full_high_rate": 1.1461278721827217,
+        "strong_full_rest_rate": 0.9539627199604688,
+        "second_half_high_critical_pct": 12.449799196787147,
+        "second_half_rest_critical_pct": 7.898259705488621,
+        "second_half_critical_difference_pp": 4.551539491298526,
+        "basic_second_half_high_rate": 0.2329540649686549,
+        "basic_second_half_rest_rate": 0.046803556432058524,
+        "strong_second_half_high_rate": 0.33467202141900937,
+        "strong_second_half_rest_rate": 0.06724004083304297
+      },
+      {
+        "name": "ta41",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.681135225375627,
+        "full_rest_critical_pct": 5.78742348358375,
+        "full_critical_difference_pp": 2.8937117417918765,
+        "basic_full_high_rate": 0.11757745226242383,
+        "basic_full_rest_rate": 1.2963667813549296,
+        "strong_full_high_rate": 1.0135095134917536,
+        "strong_full_rest_rate": 0.997722760945153,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 6.688963210702341,
+        "second_half_critical_difference_pp": 1.3377926421404682,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.05435726311180233,
+        "strong_second_half_high_rate": 0.17078203942218745,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "ta42",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 8.681135225375627,
+        "full_rest_critical_pct": 5.78742348358375,
+        "full_critical_difference_pp": 2.8937117417918765,
+        "basic_full_high_rate": 1.4266201244498407,
+        "basic_full_rest_rate": 0.8600192239591237,
+        "strong_full_high_rate": 0.5802774739508376,
+        "strong_full_rest_rate": 1.1421334407921249,
+        "second_half_high_critical_pct": 10.702341137123746,
+        "second_half_rest_critical_pct": 4.459308807134894,
+        "second_half_critical_difference_pp": 6.243032329988852,
+        "basic_second_half_high_rate": 0.5878179791223269,
+        "basic_second_half_rest_rate": 1.0405053883314752,
+        "strong_second_half_high_rate": 0.8857109906585169,
+        "strong_second_half_rest_rate": 1.1348172067812248
+      },
+      {
+        "name": "ta43",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.702341137123746,
+        "full_rest_critical_pct": 5.351170568561873,
+        "full_critical_difference_pp": 5.351170568561873,
+        "basic_full_high_rate": 0.5689852250116422,
+        "basic_full_rest_rate": 1.148130900469921,
+        "strong_full_high_rate": 0.8026755852842808,
+        "strong_full_rest_rate": 1.0702341137123745,
+        "second_half_high_critical_pct": 12.080536912751679,
+        "second_half_rest_critical_pct": 4.47427293064877,
+        "second_half_critical_difference_pp": 7.606263982102909,
+        "basic_second_half_high_rate": 0.7340073060912412,
+        "basic_second_half_rest_rate": 0.7408036700365305,
+        "strong_second_half_high_rate": 0.05752636625119847,
+        "strong_second_half_rest_rate": 0.7286673058485139
+      },
+      {
+        "name": "ta44",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.67779632721202,
+        "full_rest_critical_pct": 6.232609905397886,
+        "full_critical_difference_pp": 0.44518642181413437,
+        "basic_full_high_rate": 0.00986866452297343,
+        "basic_full_rest_rate": 1.3322697106014127,
+        "strong_full_high_rate": 1.4667302647269258,
+        "strong_full_rest_rate": 0.8466491772000952,
+        "second_half_high_critical_pct": 6.688963210702341,
+        "second_half_rest_critical_pct": 6.243032329988852,
+        "second_half_critical_difference_pp": 0.4459308807134894,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.2504242384302355,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.04777830864787386
+      },
+      {
+        "name": "ta45",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 13.35559265442404,
+        "full_rest_critical_pct": 5.564830272676683,
+        "full_critical_difference_pp": 7.790762381747357,
+        "basic_full_high_rate": 1.7394000800470186,
+        "basic_full_rest_rate": 0.7557592387600645,
+        "strong_full_high_rate": 0.9610612281730813,
+        "strong_full_rest_rate": 1.0152055227180437,
+        "second_half_high_critical_pct": 16.05351170568562,
+        "second_half_rest_critical_pct": 7.58082497212932,
+        "second_half_critical_difference_pp": 8.472686733556298,
+        "basic_second_half_high_rate": 1.854995413075984,
+        "basic_second_half_rest_rate": 0.3467281145936419,
+        "strong_second_half_high_rate": 0.4609961131700262,
+        "strong_second_half_rest_rate": 0.4700352526439483
+      },
+      {
+        "name": "ta46",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.010016694490818,
+        "full_rest_critical_pct": 7.122982749026155,
+        "full_critical_difference_pp": -1.1129660545353373,
+        "basic_full_high_rate": 0.06994200641967702,
+        "basic_full_rest_rate": 1.3122452633025117,
+        "strong_full_high_rate": 0.5814106581421191,
+        "strong_full_rest_rate": 1.1417557127283644,
+        "second_half_high_critical_pct": 6.688963210702341,
+        "second_half_rest_critical_pct": 6.688963210702341,
+        "second_half_critical_difference_pp": 0.0,
+        "basic_second_half_high_rate": 0.12010108507994229,
+        "basic_second_half_rest_rate": 1.0141869406750683,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.7089878986738127
+      },
+      {
+        "name": "ta47",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.010016694490818,
+        "full_rest_critical_pct": 6.010016694490818,
+        "full_critical_difference_pp": 0.0,
+        "basic_full_high_rate": 0.397757359925946,
+        "basic_full_rest_rate": 1.202973478800422,
+        "strong_full_high_rate": 1.3036653128348241,
+        "strong_full_rest_rate": 0.9010041611641292,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 4.9052396878483835,
+        "second_half_critical_difference_pp": 3.121516164994426,
+        "basic_second_half_high_rate": 0.2720934187404342,
+        "basic_second_half_rest_rate": 1.0624600160340765,
+        "strong_second_half_high_rate": 0.3354465132531323,
+        "strong_second_half_rest_rate": 0.4392751959267209
+      },
+      {
+        "name": "ta48",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.01669449081803,
+        "full_rest_critical_pct": 5.564830272676683,
+        "full_critical_difference_pp": 4.451864218141348,
+        "basic_full_high_rate": 0.7883509552958634,
+        "basic_full_rest_rate": 1.072775613677116,
+        "strong_full_high_rate": 0.8427329682311848,
+        "strong_full_rest_rate": 1.054648276032009,
+        "second_half_high_critical_pct": 12.040133779264215,
+        "second_half_rest_critical_pct": 4.9052396878483835,
+        "second_half_critical_difference_pp": 7.134894091415831,
+        "basic_second_half_high_rate": 0.966183574879227,
+        "basic_second_half_rest_rate": 0.21057847144803668,
+        "strong_second_half_high_rate": 0.7700946574683138,
+        "strong_second_half_rest_rate": 0.5923805057448568
+      },
+      {
+        "name": "ta49",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.348914858096828,
+        "full_rest_critical_pct": 5.78742348358375,
+        "full_critical_difference_pp": 3.5614913745130776,
+        "basic_full_high_rate": 1.2369609304097433,
+        "basic_full_rest_rate": 0.9232389553058229,
+        "strong_full_high_rate": 2.086544667096919,
+        "strong_full_rest_rate": 0.6400443764100978,
+        "second_half_high_critical_pct": 8.02675585284281,
+        "second_half_rest_critical_pct": 6.688963210702341,
+        "second_half_critical_difference_pp": 1.3377926421404682,
+        "basic_second_half_high_rate": 2.4241880092478283,
+        "basic_second_half_rest_rate": 0.526737147688417,
+        "strong_second_half_high_rate": 0.666759272121128,
+        "strong_second_half_rest_rate": 0.24789767809631683
+      },
+      {
+        "name": "ta50",
+        "benchmark": "TA",
+        "n_jobs": 30,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.67779632721202,
+        "full_rest_critical_pct": 6.67779632721202,
+        "full_critical_difference_pp": 0.0,
+        "basic_full_high_rate": 1.0852967685784285,
+        "basic_full_rest_rate": 0.9737936759162611,
+        "strong_full_high_rate": 1.9788482025870338,
+        "strong_full_rest_rate": 0.6759431979133927,
+        "second_half_high_critical_pct": 6.688963210702341,
+        "second_half_rest_critical_pct": 7.1348940914158305,
+        "second_half_critical_difference_pp": -0.4459308807134894,
+        "basic_second_half_high_rate": 0.19359522465112528,
+        "basic_second_half_rest_rate": 0.7197771172926453,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.39250639867202003
+      },
+      {
+        "name": "ta61",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.205205205205205,
+        "full_rest_critical_pct": 5.472138805472139,
+        "full_critical_difference_pp": -0.2669336002669338,
+        "basic_full_high_rate": 2.082082082082082,
+        "basic_full_rest_rate": 0.6406406406406406,
+        "strong_full_high_rate": 2.342342342342342,
+        "strong_full_rest_rate": 0.5538872205538872,
+        "second_half_high_critical_pct": 6.4128256513026045,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": 1.0688042752170999,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.10688042752171009,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.10688042752171009
+      },
+      {
+        "name": "ta62",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 9.60960960960961,
+        "full_rest_critical_pct": 4.404404404404405,
+        "full_critical_difference_pp": 5.205205205205205,
+        "basic_full_high_rate": 0.108542277216976,
+        "basic_full_rest_rate": 1.2984872422623426,
+        "strong_full_high_rate": 0.29611605174306144,
+        "strong_full_rest_rate": 1.2359626507536476,
+        "second_half_high_critical_pct": 9.619238476953909,
+        "second_half_rest_critical_pct": 4.542418169672679,
+        "second_half_critical_difference_pp": 5.0768203072812295,
+        "basic_second_half_high_rate": 0.2173020740275732,
+        "basic_second_half_rest_rate": 0.32192899855936774,
+        "strong_second_half_high_rate": 0.23197520442814892,
+        "strong_second_half_rest_rate": 0.00859167423807959
+      },
+      {
+        "name": "ta63",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.605605605605605,
+        "full_rest_critical_pct": 5.338672005338672,
+        "full_critical_difference_pp": 0.2669336002669338,
+        "basic_full_high_rate": 2.902373272743643,
+        "basic_full_rest_rate": 0.3672102437534536,
+        "strong_full_high_rate": 2.0761502242983725,
+        "strong_full_rest_rate": 0.6426179265685439,
+        "second_half_high_critical_pct": 5.61122244488978,
+        "second_half_rest_critical_pct": 5.878423513694055,
+        "second_half_critical_difference_pp": -0.2672010688042752,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.32516532182530844,
+        "strong_second_half_high_rate": 0.8058444932192428,
+        "strong_second_half_rest_rate": 0.05655049075222756
+      },
+      {
+        "name": "ta64",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 5.205205205205205,
+        "full_rest_critical_pct": 6.406406406406406,
+        "full_critical_difference_pp": -1.2012012012012008,
+        "basic_full_high_rate": 0.15658116216775436,
+        "basic_full_rest_rate": 1.2824742806120832,
+        "strong_full_high_rate": 0.4528337861671195,
+        "strong_full_rest_rate": 1.183723405945628,
+        "second_half_high_critical_pct": 4.809619238476954,
+        "second_half_rest_critical_pct": 7.214428857715431,
+        "second_half_critical_difference_pp": -2.4048096192384767,
+        "basic_second_half_high_rate": 0.3134761142396525,
+        "basic_second_half_rest_rate": 0.07463717005706012,
+        "strong_second_half_high_rate": 0.047714476572191994,
+        "strong_second_half_rest_rate": 0.174953080764704
+      },
+      {
+        "name": "ta65",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 13.213213213213212,
+        "full_rest_critical_pct": 10.41041041041041,
+        "full_critical_difference_pp": 2.802802802802802,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.3346680013346681,
+        "strong_full_high_rate": 1.2611036233083477,
+        "strong_full_rest_rate": 0.9143001268985521,
+        "second_half_high_critical_pct": 17.635270541082164,
+        "second_half_rest_critical_pct": 9.619238476953909,
+        "second_half_critical_difference_pp": 8.016032064128256,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.4523482660859777,
+        "strong_second_half_high_rate": 0.6943019898063845,
+        "strong_second_half_rest_rate": 0.2209142694838496
+      },
+      {
+        "name": "ta66",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 6.006006006006006,
+        "full_rest_critical_pct": 5.472138805472139,
+        "full_critical_difference_pp": 0.5338672005338667,
+        "basic_full_high_rate": 0.10060311567849256,
+        "basic_full_rest_rate": 1.301133629441837,
+        "strong_full_high_rate": 1.1066342724634182,
+        "strong_full_rest_rate": 0.9657899105135286,
+        "second_half_high_critical_pct": 5.61122244488978,
+        "second_half_rest_critical_pct": 5.61122244488978,
+        "second_half_critical_difference_pp": 0.0,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.4565244391630833,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.4565244391630833
+      },
+      {
+        "name": "ta67",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 4.404404404404405,
+        "full_rest_critical_pct": 6.139472806139472,
+        "full_critical_difference_pp": -1.7350684017350675,
+        "basic_full_high_rate": 1.334668001334668,
+        "basic_full_rest_rate": 0.8897786675564453,
+        "strong_full_high_rate": 1.1886886886886887,
+        "strong_full_rest_rate": 0.9384384384384383,
+        "second_half_high_critical_pct": 4.008016032064128,
+        "second_half_rest_critical_pct": 6.145624582498329,
+        "second_half_critical_difference_pp": -2.1376085504342015,
+        "basic_second_half_high_rate": 1.3958264788283032,
+        "basic_second_half_rest_rate": 0.29245888127831116,
+        "strong_second_half_high_rate": 2.379759519038076,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "ta68",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 10.41041041041041,
+        "full_rest_critical_pct": 3.470136803470137,
+        "full_critical_difference_pp": 6.9402736069402735,
+        "basic_full_high_rate": 0.970667637334304,
+        "basic_full_rest_rate": 1.011112122223233,
+        "strong_full_high_rate": 0.9388699043871459,
+        "strong_full_rest_rate": 1.0217113665389528,
+        "second_half_high_critical_pct": 9.619238476953909,
+        "second_half_rest_critical_pct": 3.740814963259853,
+        "second_half_critical_difference_pp": 5.878423513694056,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.34007408756907753,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.3869808582682607
+      },
+      {
+        "name": "ta69",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 4.804804804804805,
+        "full_rest_critical_pct": 5.739072405739072,
+        "full_critical_difference_pp": -0.934267600934267,
+        "basic_full_high_rate": 0.0,
+        "basic_full_rest_rate": 1.334668001334668,
+        "strong_full_high_rate": 0.06510575616266673,
+        "strong_full_rest_rate": 1.312966082613779,
+        "second_half_high_critical_pct": 4.809619238476954,
+        "second_half_rest_critical_pct": 5.344021376085505,
+        "second_half_critical_difference_pp": -0.5344021376085504,
+        "basic_second_half_high_rate": 0.0,
+        "basic_second_half_rest_rate": 0.0,
+        "strong_second_half_high_rate": 0.0,
+        "strong_second_half_rest_rate": 0.0
+      },
+      {
+        "name": "ta70",
+        "benchmark": "TA",
+        "n_jobs": 50,
+        "n_machines": 20,
+        "full_high_critical_pct": 4.704704704704705,
+        "full_rest_critical_pct": 5.2385719052385715,
+        "full_critical_difference_pp": -0.5338672005338667,
+        "basic_full_high_rate": 2.002002002002002,
+        "basic_full_rest_rate": 0.6673340006673341,
+        "strong_full_high_rate": 1.5948151541371882,
+        "strong_full_rest_rate": 0.8030629499556053,
+        "second_half_high_critical_pct": 4.609218436873747,
+        "second_half_rest_critical_pct": 6.479625918503674,
+        "second_half_critical_difference_pp": -1.8704074816299272,
+        "basic_second_half_high_rate": 1.1888183145952924,
+        "basic_second_half_rest_rate": 0.10189871267959648,
+        "strong_second_half_high_rate": 0.7132909887571754,
+        "strong_second_half_rest_rate": 0.0
+      }
+    ]
+  }
+}

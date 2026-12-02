@@ -1,0 +1,2 @@
+dataset,instance,jobs,machines,seed,budget,reference,greedy,best,gap_pct,decode_seconds
+TA,ta41,30,20,20261202,512,2006,2315,2272,13.260219341974079,16.784
